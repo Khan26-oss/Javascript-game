@@ -4,21 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Whack a Mole</title>
+    <link rel="stylesheet" href="style2.css "> <!-- koppelt het CSS-bestand -->
 </head>
 <body>
                      <!---HOMEPAGE--->
-    <section id="homepage" class="scherm1">
+    <main>
+         <section id="homepage" class="scherm1">
         <div class="kaart"> <!-- Die groene ekaart waar info op staat -->
             <span class="label">Welkom</span>
             <h1>Whack a Mole</h1>
             <p class="uitleg">Welkom! Sla in 30 seconden zoveel mogelijk mollen. Vul eerst je voornaam in om te beginnen. Scoor punten om naar een hoger level te gaan. In ieder level bewegen de mollen sneller.</p> <!-- uitleg over het spel -->
             
-            <ul class="legneda"> <!-- lijst met goede en slechte mollen -->
-                <li><span class="strip bruin">Gewoone mol: +1</span></li>
-                <li><span class="strip goud">Gouden mol: +3</span></li>
-                <li><span class="strip rood">Boze mol: niet raken, -2</span></li>
-                <li><span class="strip paars">Stiekeme mol: niet raken, -3</span></li>
-                <li><span class="strip zwart">Molbaas: niet raken, -5</span></li>
+           <ul class="legenda"> <!-- lijst met mollen en punten -->
+                 <li><span class="strip bruin"></span>Gewone mol: +1</li> <!-- leeg bolletje + tekst erachter -->
+                <li><span class="strip goud"></span>Gouden mol: +3</li>
+                 <li><span class="strip rood"></span>Boze mol: niet raken, -2</li>
+                 <li><span class="strip paars"></span>Stiekeme mol: niet raken, -3</li>
+                  <li><span class="strip zwart"></span>Molbaas: niet raken, -5</li>
             </ul>
 
            <form id="naamFormulier" novalidate> <!--Naam formulier-->
@@ -37,7 +39,7 @@
     </section>
 
         <!--Scherm 2: Het spel-->
-        <section id="spelscherm" class="scherm2">
+        <section id="spelscherm" class="scherm2" hidden>
             <span class="label" id="succesBadge">Succes!</span> <!--Kleine tekst boven een groot teskt-->
             <h1>Whack a Mole</h1>
             <p class="uitleg">raak de bruine en gouden mol, maar niet de gekleurde vrijand</p>
@@ -45,7 +47,7 @@
             <!--Hier komt die drie vakjes: score, tijd, level-->
             <div class="stats"> <!--die drie vakjes van tijd score en level-->
                 <div class="vak"> <!--Dit is de score-->
-                    <Span>Score</Span>
+                    <span>Score</span>
                     <strong id="scoreTekst">0</strong>
                 </div>
 
@@ -54,9 +56,9 @@
                     <strong id="tijdTekst">30 sec</strong>
                     </div>
         
-                <div class="vak"
+                <div class="vak">
                 <span>Level</span>
-                <strog id="levelTekst"></strog>
+                <strog id="levelTekst">1</strog>
             </div>
             </div>
 
@@ -64,5 +66,7 @@
                 <div id="speelveld"></div>   <!--met java script maak ik hier 9 gaten-->
             </div>
         </section>
+    </main>
+
 </body>
 </html>

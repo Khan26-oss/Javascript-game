@@ -21,13 +21,18 @@
                 <li><span class="strip zwart">Molbaas: niet raken, -5</span></li>
             </ul>
 
-            <form id="naamFormulier" novalidate>
-                <label for="naamInvoer">Jouw voornaam</label>
-                <input type="text" id="naamInvoer" maxlength="15" placeholder="Bijvoorbeld Asfandyar" autocomplete="off"> <!--Hiet vult de speler zijn naam in--> 
-                <p id="naamFout" class="fout" hidden>Vul eerst je voornaam in om te starten</p> <!--Dit is de fout medling als de speler niet zijn/haar naam invuld-->
-                <button type="submit" class="knop-oranje">Start het spel</button>
-            </form>
+           <form id="naamFormulier" novalidate> <!--Naam formulier-->
+            <label for="naamInvoer">jouw voornaam</label>
+            <input type="text" id="naamInvoer" maxlength="15" placeholder="Bijvoorbeeld Asfandyar" autocomplete="off">
+            <!--Hier komt de foutmedling als je die naam niet in toetst-->
+            <p id="naamFout" class="fout" hidden>Vul eerst je voornaam in om te starten</p>
+            <button type="submit" class="knop oranje">Start het spel</button>
+           </form>
 
+           <div class="highscores"> <!--High score card-->
+            <h2>Highscores</h2>
+            <ol class="lijst"></ol> <!--Met javascript vul ik dit-->
+           </div>
         </div>
     </section>
 </body>

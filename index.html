@@ -12,6 +12,7 @@
             <span class="label">Welkom</span>
             <h1>Whack a Mole</h1>
             <p class="uitleg">Welkom! Sla in 30 seconden zoveel mogelijk mollen. Vul eerst je voornaam in om te beginnen. Scoor punten om naar een hoger level te gaan. In ieder level bewegen de mollen sneller.</p> <!-- uitleg over het spel -->
+            
             <ul class="legneda"> <!-- lijst met goede en slechte mollen -->
                 <li><span class="strip bruin">Gewoone mol: +1</span></li>
                 <li><span class="strip goud">Gouden mol: +3</span></li>
@@ -19,6 +20,14 @@
                 <li><span class="strip paars">Stiekeme mol: niet raken, -3</span></li>
                 <li><span class="strip zwart">Molbaas: niet raken, -5</span></li>
             </ul>
+
+            <form id="naamFormulier" novalidate>
+                <label for="naamInvoer">Jouw voornaam</label>
+                <input type="text" id="naamInvoer" maxlength="15" placeholder="Bijvoorbeld Asfandyar" autocomplete="off"> <!--Hiet vult de speler zijn naam in--> 
+                <p id="naamFout" class="fout" hidden>Vul eerst je voornaam in om te starten</p> <!--Dit is de fout medling als de speler niet zijn/haar naam invuld-->
+                <button type="submit" class="knop-oranje">Start het spel</button>
+            </form>
+
         </div>
     </section>
 </body>

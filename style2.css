@@ -51,7 +51,7 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   background-color:#a9d58a;
   border: 2px solid #3d2314;
   border-radius: 4px;
-  padding: 5px 10px;
+  padding: 5px 55px;
   font-size: 0.7rem;
   font-weight: bold;
 }
@@ -88,9 +88,58 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
 .paars{background-color: purple;}
 .zwart{background-color: #1d3a1a;}
 
-#naamFormulier{width: 100%; display: grid; gap: 0.5rem; text-align: left;} /*Formulier onder elkaar*/
-#naamFormulier label{font-size: 0.75rem; font-weight: bold; } /*label van voornaam*/
-#naamInvoer{padding: 0.38rem; font-size: 0.9rem; border: 2px solid #3d2314; border-radius: 6px; background-color: #fff; }
-.fout{margin: 0;  color: #fff; background-color: #8a1f14; border-radius: 4px; font-size: 0.75rem; }/*de fout melding*/
+#naamFormulier{
+  /*Formulier onder elkaar*/
+  width: 100%; 
+  display: grid; 
+  gap: 0.5rem; 
+  text-align: left;
+} 
 
 
+#naamFormulier label{
+  /*label van voornaam*/
+  font-size: 0.75rem;
+  font-weight: bold;
+   } 
+
+
+#naamInvoer{
+  padding: 0.38rem; 
+  font-size: 0.9rem;
+  border: 2px solid #3d2314;
+  border-radius: 6px; background-color: #fff;
+
+}
+
+/*de fout melding*/
+.fout{
+  margin: 0;  
+  color: #fff; 
+  background-color: #8a1f14;
+  border-radius: 4px;
+  font-size: 0.75rem;
+   }
+
+/* de start knop*/
+.knop{
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: bold;
+  padding: 0.7rem 1rem;
+  border: 2px #3d2314;
+  border-radius: 8px;
+   background-color: #cc5232;
+  color: #fff;
+  width: 100%;
+  cursor: pointer;
+}
+
+.highscores{
+  width: 100%;
+  background-color:#fff0c2 ; 
+  border: 2px solid #3d2314;
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  box-shadow: 0 3px 0 #3d2314;;
+}

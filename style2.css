@@ -52,3 +52,18 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   font-weight: bold;
 }
 
+.uitleg{marign: 0; font-size: 12.8px; line-height: 1.5; font-weight: bold; font-family: Arial, Helvetica, sans-serif;}
+
+.legenda { /* lijst met mollen en punten */
+  list-style: none;
+  width: 100%;
+  margin: 0;
+  padding: 0.7rem  0.8rem;
+  background-color: #cfe6b9;
+  border: 2px solid #3d2314;
+  border-radius: 6px;
+  text-align: left;
+  font-size: 0.75rem;
+  display: grid;
+  gap: 0.35rem;
+}

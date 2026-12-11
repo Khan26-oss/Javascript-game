@@ -2,10 +2,14 @@
 
 body{
   margin:0;
+  margin-top: 50px;
   min-height:100vh;
   background-color:#528fa6;
   font-family:Arial, Helvetica, sans-serif;
   color:#3d2314;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
 
@@ -40,7 +44,7 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap:13px
+  gap: 13px;    
 }
 
 .label{
@@ -52,7 +56,7 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   font-weight: bold;
 }
 
-.uitleg{marign: 0; font-size: 12.8px; line-height: 1.5; font-weight: bold; font-family: Arial, Helvetica, sans-serif;}
+.uitleg{margin: 0; font-size: 12.8px; line-height: 1.5; font-weight: bold; font-family: Arial, Helvetica, sans-serif;}
 
 .legenda { /* lijst met mollen en punten */
   list-style: none;
@@ -83,3 +87,10 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
 .rood{background-color: red;}
 .paars{background-color: purple;}
 .zwart{background-color: #1d3a1a;}
+
+#naamFormulier{width: 100%; display: grid; gap: 0.5rem; text-align: left;} /*Formulier onder elkaar*/
+#naamFormulier label{font-size: 0.75rem; font-weight: bold; } /*label van voornaam*/
+#naamInvoer{padding: 0.38rem; font-size: 0.9rem; border: 2px solid #3d2314; border-radius: 6px; background-color: #fff; }
+.fout{margin: 0;  color: #fff; background-color: #8a1f14; border-radius: 4px; font-size: 0.75rem; }/*de fout melding*/
+
+

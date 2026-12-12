@@ -21,15 +21,16 @@ main {
   padding: 1.5rem 1rem; 
 }
 
-.scherm1, scherm2{
+.scherm1, .scherm2{
   width: 100%;
   max-width: 420px;
-  min-height: 100vh;
+  min-height: auto;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 0.8rem;
   text-align: center;
+}
 }
 
 h1 { margin: 0; font-size: 2.2rem; color: #1d3a1a; }
@@ -121,6 +122,7 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   font-size: 0.75rem;
    }
 
+
 /* de start knop*/
 .knop{
   font: inherit;
@@ -132,8 +134,7 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
    background-color: #cc5232;
   color: #fff;
   width: 100%;
-  cursor: pointer;
-}
+  cursor: pointer;}
 
 .highscores{
   width: 100%;
@@ -150,4 +151,22 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   padding: 1.2rem;
   text-align: left;
   font-size: 0.8rem;
+}
+
+/*spel scherm of scherm 2*/
+.staats{
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+.vak{
+  background-color: #fff0c2; 
+  border: 2px solid #3d2314; /* donkerbruine rand */
+  border-radius: 6px;
+  box-shadow: 0 3px 0 #3d2314; /*dikke onderraad*/
+  padding: 0,5rem 0.2rem;
+  display: flex;
+  flex-direction:column; /*label boven, getal onder*/
+
 }

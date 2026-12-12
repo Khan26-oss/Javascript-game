@@ -31,10 +31,10 @@ main {
   gap: 0.8rem;
   text-align: center;
 }
-}
+
 
 h1 { margin: 0; font-size: 2.2rem; color: #1d3a1a; }
-h2{ margin: 0,0,0,0.4rem; font-size: 16px}
+h2{ margin: 0,0,0.4rem; font-size: 16px}
 
 .kaart{
   width: 100%;
@@ -142,7 +142,7 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   border: 2px solid #3d2314;
   border-radius: 6px;
   padding: 0.8rem 1rem;
-  box-shadow: 0 3px 0 #3d2314;;
+  box-shadow: 0 3px 0 #3d2314;
 }
 
 /*genummerde lijst van high score*/
@@ -158,15 +158,27 @@ h2{ margin: 0,0,0,0.4rem; font-size: 16px}
   width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 8px;
+  gap: 0.5rem;
 }
 .vak{
   background-color: #fff0c2; 
   border: 2px solid #3d2314; /* donkerbruine rand */
   border-radius: 6px;
-  box-shadow: 0 3px 0 #3d2314; /*dikke onderraad*/
-  padding: 0,5rem 0.2rem;
+  padding: 0.5rem 0.2rem;
   display: flex;
   flex-direction:column; /*label boven, getal onder*/
+  align-items: center;
+}
 
+.vak span{font-size: 0.65rem; }
+
+.vak strong {
+  font-size: 16pxrem;
+}
+
+#speelveld{
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 11px;
 }

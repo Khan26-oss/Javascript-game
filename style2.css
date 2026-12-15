@@ -228,3 +228,11 @@ h2 {
   cursor: none;
   touch-action: manipulation;
 }
+
+#hamer{
+  position: fixed;
+  font-size: 48px;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 10;
+}

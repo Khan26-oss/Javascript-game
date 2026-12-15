@@ -35,8 +35,7 @@ main {
   text-align: center;
 }
 
-
-
+[hidden] { display: none !important; } /* zorgt dat het hidden-attribuut altijd werkt, ook bij display: flex */
 
 h1 {
   margin: 0;
@@ -45,7 +44,7 @@ h1 {
 }
 
 h2 {
-  margin: 0, 0, 0.4rem;
+  margin: 0 0 0.4rem;
   font-size: 16px
 }
 
@@ -165,7 +164,7 @@ h2 {
   font-size: 0.85rem;
   font-weight: bold;
   padding: 0.7rem 1rem;
-  border: 2px #3d2314;
+  border: 2px solid #3d2314;
   border-radius: 8px;
   background-color: #cc5232;
   color: #fff;
@@ -218,12 +217,14 @@ h2 {
 }
 
 .vak strong {
-  font-size: 16pxrem;
+  font-size: 16px;
 }
 
 #speelveld {
   width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 11px;
+  gap: 0,7rem;
+  cursor: none;
+  touch-action: manipulation;
 }

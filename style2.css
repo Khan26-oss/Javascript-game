@@ -1,12 +1,14 @@
-*{box-sizing: border-box;}
+* {
+  box-sizing: border-box;
+}
 
-body{
-  margin:0;
-  margin-top: 50px;
-  min-height:100vh;
-  background-color:#528fa6;
-  font-family:Arial, Helvetica, sans-serif;
-  color:#3d2314;
+body {
+  margin: 0;
+  margin-top: 20px;
+  min-height: 100vh;
+  background-color: #528fa6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3d2314;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -14,14 +16,15 @@ body{
 
 
 main {
-  display: flex; 
+  display: flex;
   flex-direction: column;
-  align-items: center; 
-  gap: 2rem; 
-  padding: 1.5rem 1rem; 
+  align-items: center;
+  gap: 2rem;
+  padding: 1.5rem 1rem;
 }
 
-.scherm1, .scherm2{
+.scherm1,
+.scherm2 {
   width: 100%;
   max-width: 420px;
   min-height: auto;
@@ -32,15 +35,21 @@ main {
   text-align: center;
 }
 
-.scherm2 {
-  display: none;
+
+
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  color: #1d3a1a;
 }
 
+h2 {
+  margin: 0, 0, 0.4rem;
+  font-size: 16px
+}
 
-h1 { margin: 0; font-size: 2.2rem; color: #1d3a1a; }
-h2{ margin: 0,0,0.4rem; font-size: 16px}
-
-.kaart{
+.kaart {
   width: 100%;
   background-color: #5c9944;
   border: 3px solid #3d2314;
@@ -49,11 +58,11 @@ h2{ margin: 0,0,0.4rem; font-size: 16px}
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;    
+  gap: 20px;
 }
 
-.label{
-  background-color:#a9d58a;
+.label {
+  background-color: #a9d58a;
   border: 2px solid #3d2314;
   border-radius: 4px;
   padding: 5px 55px;
@@ -61,13 +70,20 @@ h2{ margin: 0,0,0.4rem; font-size: 16px}
   font-weight: bold;
 }
 
-.uitleg{margin: 0; font-size: 12.8px; line-height: 1.5; font-weight: bold; font-family: Arial, Helvetica, sans-serif;}
+.uitleg {
+  margin: 0;
+  font-size: 12.8px;
+  line-height: 1.5;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
 
-.legenda { /* lijst met mollen en punten */
+.legenda {
+  /* lijst met mollen en punten */
   list-style: none;
   width: 100%;
   margin: 0;
-  padding: 0.7rem  0.8rem;
+  padding: 0.7rem 0.8rem;
   background-color: #cfe6b9;
   border: 2px solid #3d2314;
   border-radius: 6px;
@@ -76,7 +92,8 @@ h2{ margin: 0,0,0.4rem; font-size: 16px}
   display: grid;
   gap: 0.35rem;
 }
-.strip { 
+
+.strip {
   display: inline-block;
   width: 0.8rem;
   height: 0.8rem;
@@ -87,70 +104,87 @@ h2{ margin: 0,0,0.4rem; font-size: 16px}
 }
 
 /*kleuren van de bolletjes*/
-.bruin{background-color: #a8693c;}
-.goud{background-color: #FFD700;}
-.rood{background-color: red;}
-.paars{background-color: purple;}
-.zwart{background-color: #1d3a1a;}
+.bruin {
+  background-color: #a8693c;
+}
 
-#naamFormulier{
+.goud {
+  background-color: #FFD700;
+}
+
+.rood {
+  background-color: red;
+}
+
+.paars {
+  background-color: purple;
+}
+
+.zwart {
+  background-color: #1d3a1a;
+}
+
+#naamFormulier {
   /*Formulier onder elkaar*/
-  width: 100%; 
-  display: grid; 
-  gap: 0.5rem; 
+  width: 100%;
+  display: grid;
+  gap: 0.5rem;
   text-align: left;
-} 
+}
 
 
-#naamFormulier label{
+#naamFormulier label {
   /*label van voornaam*/
   font-size: 0.75rem;
   font-weight: bold;
-   } 
+}
 
 
-#naamInvoer{
-  padding: 0.38rem; 
+#naamInvoer {
+  padding: 0.38rem;
   font-size: 0.9rem;
   border: 2px solid #3d2314;
-  border-radius: 6px; background-color: #fff;
+  border-radius: 6px;
+  background-color: #fff;
 
 }
 
 /*de fout melding*/
-.fout{
-  margin: 0;  
-  color: #fff; 
+.fout {
+  margin: 0;
+  color: #fff;
   background-color: #8a1f14;
   border-radius: 4px;
   font-size: 0.75rem;
-   }
+}
 
 
 /* de start knop*/
-.knop{
+.knop {
   font: inherit;
   font-size: 0.85rem;
   font-weight: bold;
   padding: 0.7rem 1rem;
   border: 2px #3d2314;
   border-radius: 8px;
-   background-color: #cc5232;
+  background-color: #cc5232;
   color: #fff;
   width: 100%;
-  cursor: pointer;}
+  cursor: pointer;
+}
 
-.highscores{
+.highscores {
   width: 100%;
-  background-color:#fff0c2 ; 
+  background-color: #fff0c2;
   border: 2px solid #3d2314;
   border-radius: 6px;
   padding: 0.8rem 1rem;
   box-shadow: 0 3px 0 #3d2314;
+
 }
 
 /*genummerde lijst van high score*/
-.lijst{
+.lijst {
   margin: 0;
   padding: 1.2rem;
   text-align: left;
@@ -158,29 +192,36 @@ h2{ margin: 0,0,0.4rem; font-size: 16px}
 }
 
 /*spel scherm of scherm 2*/
-.staats{
+.stats {
   width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 0.5rem;
+  align-items: stretch;
 }
-.vak{
-  background-color: #fff0c2; 
-  border: 2px solid #3d2314; /* donkerbruine rand */
+
+.vak {
+  background-color: #fff0c2;
+  border: 2px solid #3d2314;
+  /* donkerbruine rand */
   border-radius: 6px;
   padding: 0.5rem 0.2rem;
   display: flex;
-  flex-direction:column; /*label boven, getal onder*/
+  flex-direction: column;
+  /*label boven, getal onder*/
   align-items: center;
 }
 
-.vak span{font-size: 0.65rem; }
+
+.vak span {
+  font-size: 0.65rem;
+}
 
 .vak strong {
   font-size: 16pxrem;
 }
 
-#speelveld{
+#speelveld {
   width: 100%;
   display: grid;
   grid-template-columns: repeat(3, 1fr);

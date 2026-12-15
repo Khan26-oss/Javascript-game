@@ -1,42 +1,47 @@
 <!DOCTYPE html>
 <html lang="nl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Whack a Mole</title>
     <link rel="stylesheet" href="style2.css"> <!-- koppelt het CSS-bestand -->
 </head>
+
 <body>
-                     <!---HOMEPAGE--->
+    <!---HOMEPAGE--->
     <main>
-         <section id="homepage" class="scherm1">
-        <div class="kaart"> <!-- Die groene ekaart waar info op staat -->
-            <span class="label">Welkom</span>
-            <h1>Whack a Mole</h1>
-            <p class="uitleg">Welkom! Sla in 30 seconden zoveel mogelijk mollen. Vul eerst je voornaam in om te beginnen. Scoor punten om naar een hoger level te gaan. In ieder level bewegen de mollen sneller.</p> <!-- uitleg over het spel -->
-            
-           <ul class="legenda"> <!-- lijst met mollen en punten -->
-                 <li><span class="strip bruin"></span>Gewone mol: +1</li> <!-- leeg bolletje + tekst erachter -->
-                <li><span class="strip goud"></span>Gouden mol: +3</li>
-                 <li><span class="strip rood"></span>Boze mol: niet raken, -2</li>
-                 <li><span class="strip paars"></span>Stiekeme mol: niet raken, -3</li>
-                  <li><span class="strip zwart"></span>Molbaas: niet raken, -5</li>
-            </ul>
+        <section id="homepage" class="scherm1">
+            <div class="kaart"> <!-- Die groene ekaart waar info op staat -->
+                <span class="label">Welkom</span>
+                <h1>Whack a Mole</h1>
+                <p class="uitleg">Welkom! Sla in 30 seconden zoveel mogelijk mollen. Vul eerst je voornaam in om te
+                    beginnen. Scoor punten om naar een hoger level te gaan. In ieder level bewegen de mollen sneller.
+                </p> <!-- uitleg over het spel -->
 
-           <form id="naamFormulier" novalidate> <!--Naam formulier-->
-            <label for="naamInvoer">Jouw voornaam</label>
-            <input type="text" id="naamInvoer" maxlength="15" placeholder="Bijvoorbeeld Asfandyar" autocomplete="off">
-            <!--Hier komt de foutmedling als je die naam niet in toetst-->
-            <p id="naamFout" class="fout" hidden>Vul eerst je voornaam in om te starten</p>
-            <button class="knop" type="submit">Start spel</button>
-           </form>
+                <ul class="legenda"> <!-- lijst met mollen en punten -->
+                    <li><span class="strip bruin"></span>Gewone mol: +1</li> <!-- leeg bolletje + tekst erachter -->
+                    <li><span class="strip goud"></span>Gouden mol: +3</li>
+                    <li><span class="strip rood"></span>Boze mol: niet raken, -2</li>
+                    <li><span class="strip paars"></span>Stiekeme mol: niet raken, -3</li>
+                    <li><span class="strip zwart"></span>Molbaas: niet raken, -5</li>
+                </ul>
 
-           <div class="highscores"> <!--High score card-->
-            <h2>Highscores</h2>
-            <ol class="lijst"></ol> <!--Met javascript vul ik dit-->
-           </div>
-        </div>
-    </section>
+                <form id="naamFormulier" novalidate> <!--Naam formulier-->
+                    <label for="naamInvoer">Jouw voornaam</label>
+                    <input type="text" id="naamInvoer" maxlength="15" placeholder="Bijvoorbeeld Asfandyar"
+                        autocomplete="off">
+                    <!--Hier komt de foutmedling als je die naam niet in toetst-->
+                    <p id="naamFout" class="fout" hidden>Vul eerst je voornaam in om te starten</p>
+                    <button class="knop" type="submit">Start spel</button>
+                </form>
+
+                <div class="highscores"> <!--High score card-->
+                    <h2>Highscores</h2>
+                    <ol class="lijst"></ol> <!--Met javascript vul ik dit-->
+                </div>
+            </div>
+        </section>
 
         <!--Scherm 2: Het spel-->
         <section id="spelscherm" class="scherm2" hidden>
@@ -54,16 +59,16 @@
                 <div class="vak">
                     <span>Tijd</span>
                     <strong id="tijdTekst">30 sec</strong>
-                    </div>
-        
+                </div>
+
                 <div class="vak">
-                <span>Level</span>
-               <strong id="levelTekst">1</strong>
-            </div>
+                    <span>Level</span>
+                    <strong id="levelTekst">1</strong>
+                </div>
             </div>
 
             <div class="kaart groen">
-                <div id="speelveld"></div>   <!--met java script maak ik hier 9 gaten-->
+                <div id="speelveld"></div> <!--met java script maak ik hier 9 gaten-->
             </div>
         </section>
     </main>
@@ -71,4 +76,5 @@
     <script src="script.js"></script>
 
 </body>
+
 </html>

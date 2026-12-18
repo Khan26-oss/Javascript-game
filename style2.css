@@ -229,6 +229,12 @@ h2 {
   touch-action: manipulation;
 }
 
+.gat{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background-color: #654321;
+}
 #hamer{
   position: fixed;
   font-size: 48px;

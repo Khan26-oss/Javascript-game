@@ -35,4 +35,17 @@ function startSpel(){
 
     const spelscherm = document.getElementById("spelscherm");   //  spelscherm van uit de HTML opgehald, zodat het straks zichtbaar kunnen maken.
     toonScherm(spelscherm); // We laten het spelscherm zien.
+    maakGaten();
+}
+
+function maakGaten(){
+    const speelveld = document.getElementById("speelveld");
+
+    // hier maak ik 9 gaten voor de mollen
+    for(let i = 0; i < 9; i++){
+        const gat = document.createElement("div");
+        gat.classList.add("gat");
+
+        speelveld.appendChild(gat);
+    }
 }
